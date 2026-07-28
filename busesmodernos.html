@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buses Modernos G7 - Trans Azul</title>
+
+<style>
+
+/* BASE */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    display:flex;
+    background:linear-gradient(120deg,#eef2f7,#f8fbff);
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:linear-gradient(180deg,#0033cc,#001a66);
+    color:white;
+    position:fixed;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:#cfd8e3;
+    text-decoration:none;
+    margin:12px 0;
+    padding:6px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+    transform:translateX(5px);
+}
+
+/* CONTENIDO */
+.main{
+    margin-left:240px;
+    width:100%;
+}
+
+/* HEADER */
+.top{
+    background:white;
+    padding:25px 30px;
+    border-bottom:1px solid #ddd;
+}
+
+.top h1{
+    margin:0;
+}
+
+.top p{
+    margin:5px 0 0;
+    color:#555;
+}
+
+/* SECCIONES */
+.section{
+    padding:30px 40px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom:20px;
+}
+
+/* TITULOS */
+.section h2{
+    margin-bottom:15px;
+    border-left:4px solid #0033cc;
+    padding-left:10px;
+}
+
+/* IMAGEN */
+.hero-img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* LISTAS */
+ul{
+    padding-left:20px;
+}
+
+ul li{
+    margin:6px 0;
+}
+
+/* GRID (para separar secciones) */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#777;
+}
+
+/* RESPONSIVE */
+@media(max-width:800px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>Trans Azul</h2>
+    <a href="file:///C:/Users/USUARIO/Documents/carpeta%20codigos/pagina%20web.html">🏠 Inicio</a>
+    <a href="file:///C:/Users/USUARIO/Documents/carpeta%20codigos/viajes.html">🚌 Viajes</a>
+    <a href="file:///C:/Users/USUARIO/Documents/carpeta%20codigos/galeria.html">📸 Galería</a>
+    <a href="file:///C:/Users/USUARIO/Documents/PAGINA%20WEB/horarios.html">🕒 Horarios</a>
+    <a href="sobrenosotros.html">📞 Sobre nosotros</a>
+</div>
+
+<!-- CONTENIDO -->
+<div class="main">
+
+<div class="header">
+    <h1>Buses Modernos G7</h1>
+    <p>Tecnología, comodidad y seguridad</p>
+</div>
+
+<!-- SOBRE -->
+<div class="section">
+    <h2>Sobre Trans Azul</h2>
+    <div class="box">
+        <p>
+        Trans Azul es una empresa de transporte interdepartamental de Bolivia
+        que conecta ciudades como Oruro, Cochabamba, Potosí, Sucre, Uyuni y
+        Villazón. Sus buses ofrecen comodidad y seguridad para los pasajeros.
+        </p>
+    </div>
+</div>
+
+<!-- BUSES -->
+<div class="section">
+    <h2>Buses G7</h2>
+    <div class="box">
+
+        <img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Marcopolo_Paradiso_G7_bus.jpg">
+
+        <p>
+        Los buses G7 son vehículos modernos usados para viajes largos.
+        Destacan por su diseño aerodinámico, comodidad y tecnología avanzada.
+        </p>
+
+        <ul>
+            <li>Asientos semicama o cama</li>
+            <li>Aire acondicionado</li>
+            <li>Pantallas de TV</li>
+            <li>Baño a bordo</li>
+            <li>Iluminación LED</li>
+        </ul>
+
+    </div>
+</div>
+
+<!-- SERVICIOS + RUTAS -->
+<div class="section">
+    <h2>Servicios y Rutas</h2>
+
+    <div class="grid">
+
+        <div class="box">
+            <h3>Servicios a Bordo</h3>
+            <ul>
+                <li>Wifi en algunos buses</li>
+                <li>Calefacción</li>
+                <li>Entretenimiento</li>
+                <li>Asientos reclinables</li>
+                <li>Viajes cómodos y seguros</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h3>Principales Rutas</h3>
+            <ul>
+                <li>Oruro - Cochabamba</li>
+                <li>Oruro - Potosí</li>
+                <li>Oruro - Sucre</li>
+                <li>Oruro - Villazón</li>
+                <li>Oruro - Uyuni</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+<p>© 2026 Trans Azul - Página de ejemplo sobre buses G7</p>
+</footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trans Azul Bolivia</title>
+
+<style>
+
+:root{
+    --azul:#08205c;
+    --azul-claro:#1f4fb8;
+    --rojo:#d63d3d;
+    --dorado:#c9a227;
+    --gris:#eef2f7;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:var(--gris);
+}
+
+/* MENU */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:280px;
+    height:100%;
+    background:linear-gradient(180deg,var(--azul),var(--azul-claro));
+    box-shadow:4px 0 20px rgba(0,0,0,.2);
+    border-right:3px solid var(--dorado);
+}
+
+.logo{
+    text-align:center;
+    padding:25px;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.logo img{
+    width:170px;
+}
+
+.logo h2{
+    color:white;
+    margin-top:10px;
+}
+
+.logo span{
+    color:var(--dorado);
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:16px 25px;
+    margin:8px 15px;
+    border-radius:12px;
+    transition:.3s;
+    font-size:17px;
+}
+
+.sidebar a:hover{
+    background:rgba(214,61,61,.25);
+    border-left:5px solid var(--dorado);
+    transform:translateX(5px);
+}
+
+/* CONTENIDO */
+
+.main{
+    margin-left:280px;
+    padding:30px;
+}
+
+/* HEADER */
+
+.header{
+    background:white;
+    padding:25px 35px;
+    border-radius:20px;
+    border-top:6px solid var(--rojo);
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.header h1{
+    color:var(--azul);
+    font-size:42px;
+}
+
+.header p{
+    color:#666;
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* BANNER */
+
+.banner{
+    margin-top:25px;
+    position:relative;
+}
+
+.banner img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+    rgba(8,32,92,.6),
+    rgba(214,61,61,.4)
+    );
+    border-radius:20px;
+}
+
+.banner-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+}
+
+.banner-text h2{
+    font-size:50px;
+}
+
+.banner-text p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:linear-gradient(90deg,var(--rojo),#ef5350);
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* SECCIONES */
+
+.section{
+    margin-top:30px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.section h2{
+    color:var(--azul);
+    margin-bottom:20px;
+}
+
+.section h2::after{
+    content:"";
+    display:block;
+    width:90px;
+    height:4px;
+    background:linear-gradient(90deg,var(--rojo),var(--dorado));
+    margin-top:10px;
+}
+
+.section p{
+    color:#555;
+    line-height:1.8;
+}
+
+/* TARJETAS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,.12);
+    border-bottom:5px solid var(--rojo);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:var(--azul);
+    padding:18px 18px 10px;
+}
+
+.card p{
+    padding:0 18px 20px;
+    color:#666;
+}
+
+.card a{
+    text-decoration:none;
+}
+
+/* DESTINOS */
+
+.destinos{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.destino{
+    background:linear-gradient(135deg,var(--azul),var(--azul-claro));
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:35px;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-top:4px solid var(--dorado);
+    border-radius:20px 20px 0 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+.main{
+    margin-left:0;
+}
+
+.destinos{
+    grid-template-columns:1fr;
+}
+
+.banner img{
+    height:280px;
+}
+
+.banner-text h2{
+    font-size:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+        <img src="C:\Users\USUARIO\Downloads\logotipovip.png">
+        
+    </div>
+    <div class="logo">
+        <img src="C:\Users\USUARIO\Downloads\logoTransAzul.png">
+       
+    </div>
+
+    <a href="file:///C:/Users/USUARIO/Documents/carpeta%20codigos/pagina%20web.html">🏠 Inicio</a>
+    <a href="file:///C:/Users/USUARIO/Documents/carpeta%20codigos/viajes.html">🚌 Viajes</a>
+    <a href="file:///C:/Users/USUARIO/Documents/carpeta%20codigos/galeria.html">📸 Galería</a>
+    <a href="file:///C:/Users/USUARIO/Documents/PAGINA%20WEB/horarios.html">🕒 Horarios</a>
+    <a href="sobrenosotros.html">📞 Sobre nosotros</a>
+</div>
+
+<!-- CONTENIDO -->
+<div class="main">
+
+<div class="header">
+    <h1>horarios</h1>
+    <p>verifica horarios</p>
+</div>
+<div class="top">
+    <h1>Cochabamba</h1>
+
+        <h3>4:30-5:40-6:00-6:45-7:30-9:00-10:30-11:30-12:30-13:30-14:30-15:30-17:00-18:00</h3>
+    </div>
+
+</div>
+    
+
+</body>
+</html>

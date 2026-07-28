@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flotas Andinas</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#eef2f7;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:linear-gradient(90deg,#003366,#0055a5);
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+/* MENU */
+
+nav{
+    background:#00264d;
+    padding:12px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    margin:0 18px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00c3ff;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.banner{
+    width:100%;
+    height:400px;
+    background:url("https://www.ticketsbolivia.com.bo/assets/images/bus-companies/30/bus_trans_azul01.jpg") center/cover;
+}
+
+/* SECCIONES */
+
+section{
+    padding:50px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    color:#003366;
+}
+
+/* TARJETAS */
+
+.servicios{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    width:300px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+    color:#003366;
+}
+
+.card p{
+    padding:0 10px 15px 10px;
+}
+
+/* LISTAS */
+
+ul{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* CONTACTO */
+
+.contacto{
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+    background:#00264d;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header id="inicio">
+<h1>Trans Azul</h1>
+<p>Viaja seguro por todo el país</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="viajes.html">Viajes</a>
+<a href="destinos.html">Destinos</a>
+<a href="horarios.html">Horarios</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="banner"></div>
+
+<section>
+<h2>Sobre Nosotros</h2>
+<p>
+Somos una empresa de transporte terrestre que conecta diferentes ciudades del país 
+con buses modernos, cómodos y seguros. Nuestro objetivo es brindar un servicio 
+confiable para todos nuestros pasajeros.
+</p>
+</section>
+
+<section id="viajes">
+<h2>Viajes</h2>
+
+<div class="servicios">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRvydelenChEAlBFJw403tJ_oqZofzbdklFw&s">
+<h3>Buses modernos</h3>
+<p>Unidades equipadas con aire acondicionado y asientos cómodos.</p>
+</div>
+
+<div class="card">
+<img src="https://busesbolivia.wordpress.com/wp-content/uploads/2016/03/17166651988724711557020499362151.jpg">
+<h3>Viajes nacionales</h3>
+<p>Conectamos diferentes ciudades con rutas seguras.</p>
+</div>
+
+<div class="card">
+<img src="https://www.univision.com/_next/image?url=https%3A%2F%2Fst1.uvnimg.com%2F40%2F19%2Ff6daadcd470dacc0d63715746198%2Fconsejos-para-viajar-sola.jpg&w=1280&q=75">
+<h3>Seguridad</h3>
+<p>Conductores profesionales y monitoreo constante del viaje.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="destinos">
+<h2>Destinos</h2>
+
+<ul>
+<li>Oruro - La Paz</li>
+<li>Oruro - Cochabamba</li>
+<li>Oruro - Santa Cruz</li>
+<li>Oruro - Potosí</li>
+</ul>
+
+</section>
+
+<section id="horarios">
+<h2>Horarios de salida</h2>
+
+<ul>
+<li>06:00 AM - Oruro a La Paz</li>
+<li>10:00 AM - Oruro a Cochabamba</li>
+<li>04:00 PM - Oruro a Santa Cruz</li>
+<li>09:00 PM - Oruro a Potosí</li>
+</ul>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<div class="contacto">
+<p>Email: contacto@flotasandinas.com</p>
+<p>Teléfono: +591 70000000</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Flotas Andinas - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
